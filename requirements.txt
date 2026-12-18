@@ -1,0 +1,7 @@
+streamlit==1.39.0
+tensorflow==2.16.2
+numpy==1.26.4
+opencv-python==4.11.0.86
+mediapipe==0.10.21
+av==19.0.2
+streamlit-webrtc==0.67.4

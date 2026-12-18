@@ -1,0 +1,58 @@
+
+# Python environments and cache
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Datasets and backups
+Dataset/
+dataset/
+Training_backup/
+scripts_old
+app_backup_before_fixes.py
+scripts/app_backup*.py
+
+# Landmark datasets
+models/landmark_dataset/
+
+# Unrelated large models and data
+models/*.pkl
+models/*.npz
+models/*.npy
+random_forest_isl.pkl
+xgboost_isl.pkl
+
+# Debugging images
+cropped_hand*.jpg
+debug_webcam_crop.jpg
+failed_landmark_samples.jpg
+missed_landmark_samples.jpg
+recovered_landmark_samples*.jpg
+test_frame.jpg
+models/random_forest_misclassified_samples.jpg
+
+# Unnecessary text file
+capture_test.py..txt
+
+# Temporary files
+.ipynb_checkpoints/
+*.tmp
+
+# Secrets and credentials
+.env
+.streamlit/secrets.toml
+
+# Experimental and diagnostic scripts
+scripts/app_backup*.py
+scripts/check_*.py
+scripts/count_*.py
+scripts/extract_*.py
+scripts/inspect_*.py
+scripts/test_*.py
+scripts/capture_test.py
+scripts/train_model.py
+scripts/train_random_forest.py
+scripts/train_xgboost.py
+scripts/verify_*.py
+scripts/view_error_samples.py
